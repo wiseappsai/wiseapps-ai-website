@@ -20,39 +20,38 @@ export const translations = {
       title: 'We architect premium digital experiences with AI at the core.',
       body:
         'From smart assistants to adaptive commerce journeys, our team blends research, UX rigor, and full-stack engineering to ship reliable software. We work as an embedded partner to accelerate innovation for enterprises and venture-backed teams across the globe.',
-      stats: [
-        { label: 'AI-native launches', value: '45+' },
-        { label: 'Client NPS', value: '72' },
-        { label: 'Countries served', value: '12' },
-      ],
+      stats: [],
     },
     projects: {
       eyebrow: 'Featured Projects',
       title: 'Signature work that proves intelligence meets polish.',
       items: [
         {
-          title: 'Aurora Finance OS',
+          title: 'GPT Refine for Slack',
           description:
-            'Unified wealth management cockpit with generative insights, live compliance guardrails, and bespoke portfolio previews.',
-          badge: 'Fintech Experience',
+            'Slack-native extension that polishes drafts, cleans up tone, summarizes threads, and captures progress without leaving chat.',
+          badge: 'Slack AI Extension',
           image:
-            'https://images.unsplash.com/photo-1545239351-1141bd82e8a6?auto=format&fit=crop&w=1600&q=80',
+            'https://images.unsplash.com/photo-1525182008055-f88b95ff7980?auto=format&fit=crop&w=1600&q=80',
+          href: 'http://gptrefine.wiseapps.ai/',
         },
         {
-          title: 'PulseCare Companion',
+          title: 'Revolve Soft on Google Play — Team Tools',
           description:
-            'Patient-facing mobile experience using multimodal AI to triage symptoms, schedule care, and surface clinician memos.',
-          badge: 'Healthcare Platform',
+            'Discover our productivity and collaboration apps, built to keep teams organized and responsive on Android.',
+          badge: 'Google Play',
           image:
-            'https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=1600&q=80',
+            'https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=1600&q=80',
+          href: 'https://play.google.com/store/apps/developer?id=revolve+soft',
         },
         {
-          title: 'OmniCommerce Brain',
+          title: 'Revolve Soft on the App Store',
           description:
-            'Retail intelligence suite powering predictive demand, adaptive storefronts, and conversational merchandising assistants.',
-          badge: 'Retail Intelligence',
+            'Explore our iOS lineup of lifestyle, utility, and productivity apps crafted for a smooth iPhone experience.',
+          badge: 'App Store',
           image:
-            'https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?auto=format&fit=crop&w=1600&q=80',
+            'https://images.unsplash.com/photo-1510557880182-3d4d3cba35a5?auto=format&fit=crop&w=1600&q=80',
+          href: 'https://apps.apple.com/tr/iphone/search?l=tr&term=cahit%20beyaz',
         },
       ],
     },
@@ -64,19 +63,19 @@ export const translations = {
           name: 'Cahit Beyaz',
           role: 'Full-Stack Software Developer',
           photo:
-            'photoUrl',
+            'https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=600&q=80',
         },
         {
           name: 'Rıdvan Beyaz',
-          role: 'Jr. Software Developer',
+          role: 'Software Developer',
           photo:
-            'photoUrl',
+            'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=600&q=80',
         },
         {
           name: 'Suleyman Beyaz',
-          role: 'Jr. Software Developer',
+          role: 'Software Developer',
           photo:
-            'photoUrl',
+            'https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=600&q=80',
         },
       ],
     },
@@ -114,39 +113,38 @@ export const translations = {
       title: 'Çekirdeğinde yapay zekâ olan premium dijital deneyimler tasarlıyoruz.',
       body:
         'Akıllı asistanlardan uyarlanabilir ticaret deneyimlerine kadar araştırma, UX disiplini ve uçtan uca mühendisliği birleştiriyoruz. Global ölçekte kurumsal ekiplerin ve girişimlerin inovasyon hızını artıran yerleşik bir ürün ortağıyız.',
-      stats: [
-        { label: 'AI odaklı lansman', value: '45+' },
-        { label: 'Müşteri NPS skoru', value: '72' },
-        { label: 'Hizmet verdiğimiz ülke', value: '12' },
-      ],
+      stats: [],
     },
     projects: {
       eyebrow: 'Öne Çıkan Projeler',
       title: 'Zekânın zarafetle buluştuğu işler.',
       items: [
         {
-          title: 'Aurora Finance OS',
+          title: 'Slack için GPT Refine',
           description:
-            'Jeneratif içgörüler, anlık uyumluluk korumaları ve kişiselleştirilmiş portföy öngörüleri sunan varlık yönetim kokpiti.',
-          badge: 'Fintek Deneyimi',
+            'Slack içinde taslakları parlatan, tonu düzelten, uzun başlıkları özetleyen ve ilerleme durumlarını çıkaran yapay zekâ eklentisi.',
+          badge: 'Slack AI Eklentisi',
           image:
-            'https://images.unsplash.com/photo-1545239351-1141bd82e8a6?auto=format&fit=crop&w=1600&q=80',
+            'https://images.unsplash.com/photo-1525182008055-f88b95ff7980?auto=format&fit=crop&w=1600&q=80',
+          href: 'http://gptrefine.wiseapps.ai/',
         },
         {
-          title: 'PulseCare Companion',
+          title: 'Google Play’de Revolve Soft — Ekip Araçları',
           description:
-            'Çok modlu yapay zekâ ile semptom triyajı, randevu planlama ve doktor notlarını birleştiren hasta uygulaması.',
-          badge: 'Sağlık Platformu',
+            'Android’de ekipleri düzenli tutan ve işbirliğini hızlandıran üretkenlik uygulamalarımızı keşfedin.',
+          badge: 'Google Play',
           image:
-            'https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=1600&q=80',
+            'https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=1600&q=80',
+          href: 'https://play.google.com/store/apps/developer?id=revolve+soft',
         },
         {
-          title: 'OmniCommerce Brain',
+          title: 'App Store’da Revolve Soft',
           description:
-            'Öngörüsel talep tahmini, uyarlanabilir vitrinler ve sohbet tabanlı satış asistanları sağlayan perakende zekâ paketi.',
-          badge: 'Perakende Zekâsı',
+            'iPhone için tasarladığımız yaşam tarzı, yardımcı ve üretkenlik uygulamalarımızı keşfedin.',
+          badge: 'App Store',
           image:
-            'https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?auto=format&fit=crop&w=1600&q=80',
+            'https://images.unsplash.com/photo-1510557880182-3d4d3cba35a5?auto=format&fit=crop&w=1600&q=80',
+          href: 'https://apps.apple.com/tr/iphone/search?l=tr&term=cahit%20beyaz',
         },
       ],
     },
@@ -158,19 +156,19 @@ export const translations = {
           name: 'Cahit Beyaz',
           role: 'Full-Stack Yazılım Geliştirici',
           photo:
-            'photoUrl',
+            'https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=600&q=80',
         },
         {
           name: 'Rıdvan Beyaz',
-          role: 'Jr. Yazılım Geliştirici',
+          role: 'Yazılım Geliştirici',
           photo:
-            'photoUrl',
+            'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=600&q=80',
         },
         {
           name: 'Süleyman Beyaz',
-          role: 'Jr. Yazılım Geliştirici',
+          role: 'Yazılım Geliştirici',
           photo:
-            'photoUrl',
+            'https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=600&q=80',
         },
       ],
     },
