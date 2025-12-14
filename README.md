@@ -1,16 +1,36 @@
-# React + Vite
+# WiseApps AI Marketing Site
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Single-page marketing site built with React + Vite for the WiseApps AI studio. It highlights GPT Refine for Slack, Revolve Soft’s Google Play and App Store portfolios, and the team.
 
-Currently, two official plugins are available:
+## Stack
+- React 18 with Vite
+- TailwindCSS for styling
+- Framer Motion for animations
+- React Router (single route with hash-based section navigation)
+- i18n via a simple translation map (English and Turkish)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Getting Started
+```bash
+npm install
+npm run dev
+```
+Then open the dev server URL printed in the terminal (default: `http://localhost:5173`).
 
-## React Compiler
+## Build
+```bash
+npm run build
+```
+Assets output to `dist/`. Use any static host (e.g., Vercel, Netlify, S3) to serve the built site.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Content Management
+- Project cards and links live in `src/i18n/translations.js` under `projects.items`.
+- Team member names, roles, and photos are also in `src/i18n/translations.js`.
+- SEO meta tags and structured data are defined in `index.html`.
 
-## Expanding the ESLint configuration
+## Sections
+- Hero, About, Projects, Team, CTA, Footer.
+- Header links use hash anchors (`/#about`, `/#work`, etc.) for smooth scrolling.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Notes
+- Dark mode is supported via theme toggle in context.
+- Images use remote Unsplash placeholders; replace with branded assets before launch.
