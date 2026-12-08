@@ -1,6 +1,6 @@
 // Apps published on Google Play under the "Revolve Soft" developer account.
 // Source: https://play.google.com/store/apps/developer?id=revolve+soft (checked 8 Dec 2026).
-// Listed: apps that are both in the revolvesoft workspace folder and live on Google Play.
+// Listed: apps live on Google Play that the owner chose to show (Hadisi Şerif is left out on purpose).
 // Names follow each store listing in that language. Icons are the store icons, saved in public/apps.
 
 export const PLAY_DEVELOPER_URL = 'https://play.google.com/store/apps/developer?id=revolve+soft'
@@ -13,10 +13,12 @@ export const order = [
   'com.rs.qr_scanner',
   'com.rs.qr_scanner.pro',
   'com.revolvesoft.device_info',
+  'ai.wiseapps.batterylens',
   'ai.wiseapps.archiver',
   'ai.wiseapps.simtoolkit',
   'ai.wiseapps.whatismyip',
   'com.revolvesoft.ai_repair_diy',
+  'com.revolvesoft.blockpuzzle',
 ]
 
 export const apps = {
@@ -99,6 +101,26 @@ export const apps = {
       tr: 'Bozulan şeyin fotoğrafını çekin; olası arızayı, gereken aletleri, tahmini maliyeti ve güvenli onarım adımlarını görün.',
     },
     facts: { en: ['First guide free'], tr: ['İlk rehber ücretsiz'] },
+  },
+  'ai.wiseapps.batterylens': {
+    icon: '/apps/ai.wiseapps.batterylens.png',
+    paid: false,
+    name: { en: 'Battery Lens: Charge Monitor', tr: 'Battery Lens: Charge Monitor' },
+    summary: {
+      en: 'Battery condition, charging power, temperature alerts and charge history.',
+      tr: 'Pil durumu, şarj gücü, sıcaklık uyarıları ve şarj geçmişi.',
+    },
+    facts: { en: ['No ads', 'No account'], tr: ['Reklamsız', 'Hesap gerekmez'] },
+  },
+  'com.revolvesoft.blockpuzzle': {
+    icon: '/apps/com.revolvesoft.blockpuzzle.png',
+    paid: false,
+    name: { en: 'Block Puzzle: Iznik Tiles', tr: 'Blok Bulmaca: Çini' },
+    summary: {
+      en: 'A relaxed block puzzle on an 8×8 board with Iznik tile artwork. No timer.',
+      tr: '8×8 tahtada, İznik çinisi desenli sakin bir blok bulmaca. Süre sınırı yok.',
+    },
+    facts: { en: ['Works offline'], tr: ['İnternetsiz çalışır'] },
   },
 }
 

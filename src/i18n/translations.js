@@ -28,8 +28,7 @@ export const translations = {
         'WiseApps AI is a software company focused on one thing: apps that save people time in their daily lives. We design, build, publish and support our own Android apps and release them on Google Play under the Revolve Soft name.',
       facts: [
         { label: 'Google Play publisher', value: 'Revolve Soft' },
-        { label: 'Published apps', value: '8' },
-        // Sum of the Google Play install ranges of the 8 listed apps on 8 Dec 2026 (104K+). unslop-anything-ignore invented-stat
+        // Sum of the Google Play install ranges of the 10 apps shown on the site, 8 Dec 2026 (104K+). unslop-anything-ignore invented-stat
         { label: 'Google Play downloads, Dec 2026', value: '100,000+' },
       ],
     },
@@ -73,8 +72,7 @@ export const translations = {
         'WiseApps AI tek bir şeye odaklanan bir yazılım şirketidir: insanlara günlük hayatta zaman kazandıran uygulamalar. Kendi Android uygulamalarımızı tasarlıyor, geliştiriyor, yayınlıyor ve destekliyoruz; hepsi Google Play’de Revolve Soft adıyla yayında.',
       facts: [
         { label: 'Google Play yayıncısı', value: 'Revolve Soft' },
-        { label: 'Yayındaki uygulama', value: '8' },
-        // Sum of the Google Play install ranges of the 8 listed apps on 8 Dec 2026 (104K+). unslop-anything-ignore invented-stat
+        // Sum of the Google Play install ranges of the 10 apps shown on the site, 8 Dec 2026 (104K+). unslop-anything-ignore invented-stat
         { label: 'Google Play indirmesi, Aralık 2026', value: '100.000+' },
       ],
     },
