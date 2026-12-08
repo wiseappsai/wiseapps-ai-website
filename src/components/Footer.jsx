@@ -16,9 +16,6 @@ const Footer = () => {
             Google Play
           </a>
           </span>
-          <a href="/app-ads.txt" className="link font-mono text-[13px]">
-            app-ads.txt
-          </a>
         </p>
       </div>
     </footer>
