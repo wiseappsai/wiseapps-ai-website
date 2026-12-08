@@ -1,20 +1,18 @@
 import Header from '../components/Header.jsx'
-import Hero from '../components/Hero.jsx'
-import AboutSection from '../components/sections/AboutSection.jsx'
-import ProjectsSection from '../components/sections/ProjectsSection.jsx'
-import TeamSection from '../components/sections/TeamSection.jsx'
-import CtaSection from '../components/sections/CtaSection.jsx'
 import Footer from '../components/Footer.jsx'
+import Hero from '../components/sections/Hero.jsx'
+import AppsSection from '../components/sections/AppsSection.jsx'
+import CompanySection from '../components/sections/CompanySection.jsx'
+import ContactSection from '../components/sections/ContactSection.jsx'
 
 const HomePage = () => (
-  <div className="min-h-screen bg-[#f7f9fc] text-slate-900 dark:bg-brand-dark dark:text-slate-100">
+  <div className="min-h-screen bg-page text-ink">
     <Header />
-    <main className="mx-auto flex w-full flex-col gap-28 px-6 pb-24 pt-32 sm:px-10 lg:px-16">
+    <main>
       <Hero />
-      <AboutSection />
-      <ProjectsSection />
-      <TeamSection />
-      <CtaSection />
+      <AppsSection />
+      <CompanySection />
+      <ContactSection />
     </main>
     <Footer />
   </div>

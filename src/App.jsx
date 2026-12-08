@@ -2,6 +2,9 @@ import { Route, Routes, useLocation } from 'react-router-dom'
 import { useEffect } from 'react'
 import HomePage from './pages/HomePage.jsx'
 
+const scrollBehavior = () =>
+  window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'
+
 const ScrollToHash = () => {
   const location = useLocation()
 
@@ -10,10 +13,10 @@ const ScrollToHash = () => {
     if (hash) {
       const element = document.getElementById(hash)
       if (element) {
-        element.scrollIntoView({ behavior: 'smooth', block: 'start' })
+        element.scrollIntoView({ behavior: scrollBehavior(), block: 'start' })
       }
     } else {
-      window.scrollTo({ top: 0, behavior: 'smooth' })
+      window.scrollTo({ top: 0, behavior: scrollBehavior() })
     }
   }, [location])
 

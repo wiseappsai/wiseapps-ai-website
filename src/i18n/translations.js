@@ -1,188 +1,116 @@
 export const translations = {
   en: {
+    skip: 'Skip to apps',
     nav: {
-      about: 'About',
-      work: 'Projects',
-      team: 'Team',
+      work: 'Apps',
+      about: 'Company',
       contact: 'Contact',
     },
-    headerHire: 'Hire Us',
+    theme: { toDark: 'Switch to dark theme', toLight: 'Switch to light theme' },
+    language: 'Language',
     hero: {
-      eyebrow: 'WiseApps AI',
-      title: 'Building the future with intelligent software',
+      title: 'Focused Android apps for everyday phone problems.',
       body:
-        'WiseApps AI is a product-driven studio helping ambitious companies design, build, and scale beautiful AI-powered mobile apps, web platforms, and internal tools.',
-      primaryCta: 'Our Work',
-      secondaryCta: 'Contact',
+        'WiseApps AI is the studio behind Revolve Soft on Google Play. We build and maintain eight apps for checking your connection, handling files, scanning codes and understanding your device.',
+      primaryCta: 'Browse the apps',
+      secondaryCta: 'Revolve Soft on Google Play',
+      iconsLabel: 'Our apps on Google Play',
     },
-    about: {
-      eyebrow: 'About Us',
-      title: 'We architect premium digital experiences with AI at the core.',
+    apps: {
+      title: 'Apps on Google Play',
+      body: 'Every app below is live on Google Play. Each link opens its store page.',
+      open: 'Open on Google Play',
+      free: 'Free',
+      paid: 'Paid',
+    },
+    company: {
+      title: 'About the company',
       body:
-        'From smart assistants to adaptive commerce journeys, our team blends research, UX rigor, and full-stack engineering to ship reliable software. We work as an embedded partner to accelerate innovation for enterprises and venture-backed teams across the globe.',
-      stats: [],
-    },
-    projects: {
-      eyebrow: 'Featured Projects',
-      title: 'Signature work that proves intelligence meets polish.',
-      items: [
-        {
-          title: 'GPT Refine for Slack',
-          description:
-            'Slack-native extension that polishes drafts, cleans up tone, summarizes threads, and captures progress without leaving chat.',
-          badge: 'Slack AI Extension',
-          image:
-            'https://images.unsplash.com/photo-1525182008055-f88b95ff7980?auto=format&fit=crop&w=1600&q=80',
-          href: 'http://gptrefine.wiseapps.ai/',
-        },
-        {
-          title: 'Revolve Soft on Google Play — Team Tools',
-          description:
-            'Discover our productivity and collaboration apps, built to keep teams organized and responsive on Android.',
-          badge: 'Google Play',
-          image:
-            'https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=1600&q=80',
-          href: 'https://play.google.com/store/apps/developer?id=revolve+soft',
-        },
-        {
-          title: 'Revolve Soft on the App Store',
-          description:
-            'Explore our iOS lineup of lifestyle, utility, and productivity apps crafted for a smooth iPhone experience.',
-          badge: 'App Store',
-          image:
-            'https://images.unsplash.com/photo-1510557880182-3d4d3cba35a5?auto=format&fit=crop&w=1600&q=80',
-          href: 'https://apps.apple.com/tr/iphone/search?l=tr&term=cahit%20beyaz',
-        },
+        'WiseApps AI is a small software company. We design, build, publish and support our own Android apps, and release them on Google Play under the Revolve Soft name. Each app does one job, and we keep updating it after release.',
+      facts: [
+        { label: 'Google Play publisher', value: 'Revolve Soft' },
+        { label: 'Published apps', value: '8' },
+        // Sum of the Google Play install ranges of the 8 listed apps on 8 Dec 2026 (104K+). unslop-anything-ignore invented-stat
+        { label: 'Google Play downloads, Dec 2026', value: '100,000+' },
+      ],
+      teamTitle: 'Team',
+      team: [
+        { name: 'Cahit Beyaz', role: 'Full-stack software developer' },
+        { name: 'Rıdvan Beyaz', role: 'Software developer' },
+        { name: 'Süleyman Beyaz', role: 'Software developer' },
+      ],
+      otherTitle: 'Other work',
+      other: [
+        { label: 'GPT Refine for Slack', href: 'http://gptrefine.wiseapps.ai/' },
+        { label: 'Our iPhone apps on the App Store', href: 'https://apps.apple.com/tr/iphone/search?l=tr&term=cahit%20beyaz' },
       ],
     },
-    team: {
-      eyebrow: 'The Team',
-      title: 'A multi-disciplinary crew of strategists, designers, and engineers.',
-      members: [
-        {
-          name: 'Cahit Beyaz',
-          role: 'Full-Stack Software Developer',
-          photo:
-            'https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=600&q=80',
-        },
-        {
-          name: 'Rıdvan Beyaz',
-          role: 'Software Developer',
-          photo:
-            'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=600&q=80',
-        },
-        {
-          name: 'Suleyman Beyaz',
-          role: 'Software Developer',
-          photo:
-            'https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=600&q=80',
-        },
+    contact: {
+      title: 'Contact',
+      rows: [
+        { label: 'General and app support', email: 'hello@wiseapps.ai' },
+        { label: 'Careers', email: 'talent@wiseapps.ai' },
       ],
-    },
-    cta: {
-      eyebrow: 'Let’s Build',
-      title: 'Bring your next AI initiative to life.',
-      body:
-        'Looking for a launch partner or a new team to join? We take on select engagements where quality, velocity, and craft matter.',
-      primaryCta: 'Start a project',
-      secondaryCta: 'Join the team',
     },
     footer: {
-      tagline: 'Crafting intelligent products from Istanbul to San Francisco.',
-      rights: 'All rights reserved.',
+      line: 'Apps published on Google Play as Revolve Soft.',
     },
   },
   tr: {
+    skip: 'Uygulamalara geç',
     nav: {
-      about: 'Hakkımızda',
-      work: 'Projeler',
-      team: 'Ekip',
+      work: 'Uygulamalar',
+      about: 'Şirket',
       contact: 'İletişim',
     },
-    headerHire: 'Bizimle Çalışın',
+    theme: { toDark: 'Koyu temaya geç', toLight: 'Açık temaya geç' },
+    language: 'Dil',
     hero: {
-      eyebrow: 'WiseApps AI',
-      title: 'Akıllı yazılımla geleceği inşa ediyoruz',
+      title: 'Günlük telefon sorunlarına odaklı Android uygulamaları.',
       body:
-        'WiseApps AI, cesur markalar için yapay zekâ destekli mobil uygulamalar, web platformları ve özel araçlar tasarlayıp geliştiren ürün odaklı bir stüdyodur.',
-      primaryCta: 'Çalışmalarımız',
-      secondaryCta: 'İletişim',
+        'WiseApps AI, Google Play’deki Revolve Soft hesabının arkasındaki stüdyodur. Bağlantınızı kontrol etmek, dosyaları yönetmek, kod taramak ve cihazınızı tanımak için sekiz uygulama geliştirip güncel tutuyoruz.',
+      primaryCta: 'Uygulamalara göz atın',
+      secondaryCta: 'Google Play’de Revolve Soft',
+      iconsLabel: 'Google Play’deki uygulamalarımız',
     },
-    about: {
-      eyebrow: 'Biz Kimiz?',
-      title: 'Çekirdeğinde yapay zekâ olan premium dijital deneyimler tasarlıyoruz.',
+    apps: {
+      title: 'Google Play’deki uygulamalar',
+      body: 'Aşağıdaki uygulamaların hepsi Google Play’de yayında. Her bağlantı uygulamanın mağaza sayfasını açar.',
+      open: 'Google Play’de aç',
+      free: 'Ücretsiz',
+      paid: 'Ücretli',
+    },
+    company: {
+      title: 'Şirket hakkında',
       body:
-        'Akıllı asistanlardan uyarlanabilir ticaret deneyimlerine kadar araştırma, UX disiplini ve uçtan uca mühendisliği birleştiriyoruz. Global ölçekte kurumsal ekiplerin ve girişimlerin inovasyon hızını artıran yerleşik bir ürün ortağıyız.',
-      stats: [],
-    },
-    projects: {
-      eyebrow: 'Öne Çıkan Projeler',
-      title: 'Zekânın zarafetle buluştuğu işler.',
-      items: [
-        {
-          title: 'Slack için GPT Refine',
-          description:
-            'Slack içinde taslakları parlatan, tonu düzelten, uzun başlıkları özetleyen ve ilerleme durumlarını çıkaran yapay zekâ eklentisi.',
-          badge: 'Slack AI Eklentisi',
-          image:
-            'https://images.unsplash.com/photo-1525182008055-f88b95ff7980?auto=format&fit=crop&w=1600&q=80',
-          href: 'http://gptrefine.wiseapps.ai/',
-        },
-        {
-          title: 'Google Play’de Revolve Soft — Ekip Araçları',
-          description:
-            'Android’de ekipleri düzenli tutan ve işbirliğini hızlandıran üretkenlik uygulamalarımızı keşfedin.',
-          badge: 'Google Play',
-          image:
-            'https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=1600&q=80',
-          href: 'https://play.google.com/store/apps/developer?id=revolve+soft',
-        },
-        {
-          title: 'App Store’da Revolve Soft',
-          description:
-            'iPhone için tasarladığımız yaşam tarzı, yardımcı ve üretkenlik uygulamalarımızı keşfedin.',
-          badge: 'App Store',
-          image:
-            'https://images.unsplash.com/photo-1510557880182-3d4d3cba35a5?auto=format&fit=crop&w=1600&q=80',
-          href: 'https://apps.apple.com/tr/iphone/search?l=tr&term=cahit%20beyaz',
-        },
+        'WiseApps AI küçük bir yazılım şirketidir. Kendi Android uygulamalarımızı tasarlıyor, geliştiriyor, yayınlıyor ve destekliyoruz; hepsi Google Play’de Revolve Soft adıyla yayında. Her uygulama tek bir işi yapar ve yayından sonra da güncellemeye devam ederiz.',
+      facts: [
+        { label: 'Google Play yayıncısı', value: 'Revolve Soft' },
+        { label: 'Yayındaki uygulama', value: '8' },
+        // Sum of the Google Play install ranges of the 8 listed apps on 8 Dec 2026 (104K+). unslop-anything-ignore invented-stat
+        { label: 'Google Play indirmesi, Aralık 2026', value: '100.000+' },
+      ],
+      teamTitle: 'Ekip',
+      team: [
+        { name: 'Cahit Beyaz', role: 'Full-stack yazılım geliştirici' },
+        { name: 'Rıdvan Beyaz', role: 'Yazılım geliştirici' },
+        { name: 'Süleyman Beyaz', role: 'Yazılım geliştirici' },
+      ],
+      otherTitle: 'Diğer çalışmalar',
+      other: [
+        { label: 'Slack için GPT Refine', href: 'http://gptrefine.wiseapps.ai/' },
+        { label: 'App Store’daki iPhone uygulamalarımız', href: 'https://apps.apple.com/tr/iphone/search?l=tr&term=cahit%20beyaz' },
       ],
     },
-    team: {
-      eyebrow: 'Ekip',
-      title: 'Strateji, tasarım ve mühendislikten oluşan çok disiplinli bir kadro.',
-      members: [
-        {
-          name: 'Cahit Beyaz',
-          role: 'Full-Stack Yazılım Geliştirici',
-          photo:
-            'https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=600&q=80',
-        },
-        {
-          name: 'Rıdvan Beyaz',
-          role: 'Yazılım Geliştirici',
-          photo:
-            'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=600&q=80',
-        },
-        {
-          name: 'Süleyman Beyaz',
-          role: 'Yazılım Geliştirici',
-          photo:
-            'https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=600&q=80',
-        },
+    contact: {
+      title: 'İletişim',
+      rows: [
+        { label: 'Genel ve uygulama desteği', email: 'hello@wiseapps.ai' },
+        { label: 'Kariyer', email: 'talent@wiseapps.ai' },
       ],
-    },
-    cta: {
-      eyebrow: 'Birlikte Üretelim',
-      title: 'Yeni yapay zekâ girişiminizi hayata geçirelim.',
-      body:
-        'Yeni bir ürün ortağı mı arıyorsunuz yoksa yeni bir ekibe mi katılmak istiyorsunuz? Kalitenin ve hızın kritik olduğu seçili projeler alıyoruz.',
-      primaryCta: 'Proje Başlat',
-      secondaryCta: 'Ekibe Katıl',
     },
     footer: {
-      tagline: 'İstanbul’dan San Francisco’ya akıllı ürünler tasarlıyoruz.',
-      rights: 'Tüm hakları saklıdır.',
+      line: 'Uygulamalar Google Play’de Revolve Soft adıyla yayınlanır.',
     },
   },
 }

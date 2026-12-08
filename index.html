@@ -2,58 +2,177 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>WiseApps AI | AI Product Studio for Mobile, Web, and Slack</title>
-    <meta
-      name="description"
-      content="WiseApps AI is a product studio that designs and builds AI-powered mobile apps, web platforms, and Slack extensions like GPT Refine."
-    />
-    <meta
-      name="keywords"
-      content="WiseApps AI, GPT Refine, Slack extension, AI product studio, mobile apps, web platforms, Revolve Soft, Google Play, App Store"
-    />
+    <title>WiseApps AI | Android apps on Google Play</title>
+    <meta name="description" content="WiseApps AI builds and publishes focused Android apps on Google Play as Revolve Soft: data usage, IP and SIM tools, device info, archiver, QR scanner and more." />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="WiseApps AI | AI Product Studio for Mobile, Web, and Slack" />
-    <meta
-      property="og:description"
-      content="Embedded product partners building AI-native experiences across mobile, web, and Slack."
-    />
+    <meta property="og:title" content="WiseApps AI | Android apps on Google Play" />
+    <meta property="og:description" content="WiseApps AI builds and publishes focused Android apps on Google Play as Revolve Soft: data usage, IP and SIM tools, device info, archiver, QR scanner and more." />
     <meta property="og:url" content="https://wiseapps.ai/" />
-    <meta
-      property="og:image"
-      content="https://images.unsplash.com/photo-1525182008055-f88b95ff7980?auto=format&fit=crop&w=1200&q=80"
-    />
     <meta property="og:site_name" content="WiseApps AI" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="WiseApps AI | AI Product Studio for Mobile, Web, and Slack" />
-    <meta
-      name="twitter:description"
-      content="We craft AI-powered products, from Slack extensions to mobile and web platforms."
-    />
-    <meta
-      name="twitter:image"
-      content="https://images.unsplash.com/photo-1525182008055-f88b95ff7980?auto=format&fit=crop&w=1200&q=80"
-    />
-    <meta name="theme-color" content="#0f172a" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="WiseApps AI | Android apps on Google Play" />
+    <meta name="twitter:description" content="WiseApps AI builds and publishes focused Android apps on Google Play as Revolve Soft: data usage, IP and SIM tools, device info, archiver, QR scanner and more." />
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0b1219" media="(prefers-color-scheme: dark)" />
     <link rel="canonical" href="https://wiseapps.ai/" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem('wiseapps-theme');
+          if (t === 'dark' || (!t && matchMedia('(prefers-color-scheme: dark)').matches)) document.documentElement.classList.add('dark');
+        } catch (e) {}
+      })();
+    </script>
     <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "Organization",
-        "name": "WiseApps AI",
-        "url": "https://wiseapps.ai/",
-        "logo": "/vite.svg",
-        "sameAs": [
-          "http://gptrefine.wiseapps.ai/",
-          "https://play.google.com/store/apps/developer?id=revolve+soft",
-          "https://apps.apple.com/tr/iphone/search?l=tr&term=cahit%20beyaz"
-        ]
-      }
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://wiseapps.ai/#org",
+      "name": "WiseApps AI",
+      "url": "https://wiseapps.ai/",
+      "logo": "https://wiseapps.ai/favicon.svg",
+      "email": "hello@wiseapps.ai",
+      "sameAs": [
+        "https://play.google.com/store/apps/developer?id=revolve+soft",
+        "http://gptrefine.wiseapps.ai/",
+        "https://apps.apple.com/tr/iphone/search?l=tr&term=cahit%20beyaz"
+      ]
+    },
+    {
+      "@type": "ItemList",
+      "name": "WiseApps AI apps on Google Play",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@type": "SoftwareApplication",
+            "name": "Data Usage Tracker Monitor",
+            "operatingSystem": "Android",
+            "applicationCategory": "UtilitiesApplication",
+            "url": "https://play.google.com/store/apps/details?id=com.rs.data_usage",
+            "publisher": {
+              "@id": "https://wiseapps.ai/#org"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@type": "SoftwareApplication",
+            "name": "What Is My IP? VPN & DNS Check",
+            "operatingSystem": "Android",
+            "applicationCategory": "UtilitiesApplication",
+            "url": "https://play.google.com/store/apps/details?id=ai.wiseapps.whatismyip",
+            "publisher": {
+              "@id": "https://wiseapps.ai/#org"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@type": "SoftwareApplication",
+            "name": "SIM Toolkit: Network & Signal",
+            "operatingSystem": "Android",
+            "applicationCategory": "UtilitiesApplication",
+            "url": "https://play.google.com/store/apps/details?id=ai.wiseapps.simtoolkit",
+            "publisher": {
+              "@id": "https://wiseapps.ai/#org"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "item": {
+            "@type": "SoftwareApplication",
+            "name": "Device Info: CPU & System Info",
+            "operatingSystem": "Android",
+            "applicationCategory": "UtilitiesApplication",
+            "url": "https://play.google.com/store/apps/details?id=com.revolvesoft.device_info",
+            "publisher": {
+              "@id": "https://wiseapps.ai/#org"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "item": {
+            "@type": "SoftwareApplication",
+            "name": "Archiver: ZIP & RAR Extractor",
+            "operatingSystem": "Android",
+            "applicationCategory": "UtilitiesApplication",
+            "url": "https://play.google.com/store/apps/details?id=ai.wiseapps.archiver",
+            "publisher": {
+              "@id": "https://wiseapps.ai/#org"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "item": {
+            "@type": "SoftwareApplication",
+            "name": "QR Code & Barcode Scanner",
+            "operatingSystem": "Android",
+            "applicationCategory": "UtilitiesApplication",
+            "url": "https://play.google.com/store/apps/details?id=com.rs.qr_scanner",
+            "publisher": {
+              "@id": "https://wiseapps.ai/#org"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "item": {
+            "@type": "SoftwareApplication",
+            "name": "QR & Barcode Scanner: No Ads",
+            "operatingSystem": "Android",
+            "applicationCategory": "UtilitiesApplication",
+            "url": "https://play.google.com/store/apps/details?id=com.rs.qr_scanner.pro",
+            "publisher": {
+              "@id": "https://wiseapps.ai/#org"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "item": {
+            "@type": "SoftwareApplication",
+            "name": "AI Repair DIY: Photo Fix Guide",
+            "operatingSystem": "Android",
+            "applicationCategory": "UtilitiesApplication",
+            "url": "https://play.google.com/store/apps/details?id=com.revolvesoft.ai_repair_diy",
+            "publisher": {
+              "@id": "https://wiseapps.ai/#org"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
     </script>
   </head>
   <body>
     <div id="root"></div>
+    <noscript>
+      <p>WiseApps AI publishes Android apps on Google Play as Revolve Soft:
+        <a href="https://play.google.com/store/apps/developer?id=revolve+soft">see all apps</a>.
+        Contact: <a href="mailto:hello@wiseapps.ai">hello@wiseapps.ai</a></p>
+    </noscript>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>

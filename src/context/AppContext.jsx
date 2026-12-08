@@ -24,7 +24,9 @@ const resolveInitialTheme = () => {
 
 const resolveInitialLanguage = () => {
   if (typeof window === 'undefined') return 'en'
-  return getStoredValue('wiseapps-language', 'en')
+  const stored = getStoredValue('wiseapps-language', null)
+  if (stored === 'en' || stored === 'tr') return stored
+  return window.navigator.language?.toLowerCase().startsWith('tr') ? 'tr' : 'en'
 }
 
 export const AppProvider = ({ children }) => {

@@ -5,18 +5,23 @@ export default {
   theme: {
     extend: {
       fontFamily: {
-        sans: ['"Inter"', 'ui-sans-serif', 'system-ui'],
+        sans: ['"IBM Plex Sans"', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+        mono: ['"IBM Plex Mono"', 'ui-monospace', 'SFMono-Regular', 'monospace'],
       },
+      // Color roles. Values live in src/index.css so light and dark are real palettes.
       colors: {
-        'brand-blue': '#2BC0F9',
-        'brand-pink': '#FC6076',
-        'brand-dark': '#0F172A',
+        page: 'rgb(var(--page) / <alpha-value>)',
+        surface: 'rgb(var(--surface) / <alpha-value>)',
+        ink: 'rgb(var(--ink) / <alpha-value>)',
+        muted: 'rgb(var(--muted) / <alpha-value>)',
+        line: 'rgb(var(--line) / <alpha-value>)',
+        accent: 'rgb(var(--accent) / <alpha-value>)',
+        'on-accent': 'rgb(var(--on-accent) / <alpha-value>)',
+        // The original brand blue, kept for the logo mark rule.
+        brand: '#2BC0F9',
       },
-      boxShadow: {
-        soft: '0 25px 80px rgba(15, 23, 42, 0.08)',
-      },
-      backgroundImage: {
-        'brand-gradient': 'linear-gradient(120deg, #2BC0F9, #FC6076)',
+      maxWidth: {
+        page: '72rem',
       },
     },
   },

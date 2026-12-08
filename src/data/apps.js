@@ -1,0 +1,105 @@
+// Apps published on Google Play under the "Revolve Soft" developer account.
+// Source: https://play.google.com/store/apps/developer?id=revolve+soft (checked 8 Dec 2026).
+// Listed: apps that are both in the revolvesoft workspace folder and live on Google Play.
+// Names follow each store listing in that language. Icons are the store icons, saved in public/apps.
+
+export const PLAY_DEVELOPER_URL = 'https://play.google.com/store/apps/developer?id=revolve+soft'
+
+export const playUrl = (pkg) => `https://play.google.com/store/apps/details?id=${pkg}`
+
+// Display order: the most downloaded apps first, the paid QR scanner next to the free one.
+export const order = [
+  'com.rs.data_usage',
+  'com.rs.qr_scanner',
+  'com.rs.qr_scanner.pro',
+  'com.revolvesoft.device_info',
+  'ai.wiseapps.archiver',
+  'ai.wiseapps.simtoolkit',
+  'ai.wiseapps.whatismyip',
+  'com.revolvesoft.ai_repair_diy',
+]
+
+export const apps = {
+  'com.rs.data_usage': {
+    icon: '/apps/com.rs.data_usage.png',
+    paid: false,
+    name: { en: 'Data Usage Tracker Monitor', tr: 'Veri Takibi ve Monitör Mobil' },
+    summary: {
+      en: 'Mobile and Wi‑Fi usage in real time, with plan limits, alerts and home screen widgets.',
+      tr: 'Mobil ve Wi‑Fi kullanımını anlık gösterir; plan limiti, uyarılar ve ana ekran widget’ları sunar.',
+    },
+    facts: { en: [], tr: [] },
+  },
+  'ai.wiseapps.whatismyip': {
+    icon: '/apps/ai.wiseapps.whatismyip.png',
+    paid: false,
+    name: { en: 'What Is My IP? VPN & DNS Check', tr: 'What Is My IP? VPN & DNS Check' },
+    summary: {
+      en: 'Your public IPv4 and IPv6, provider and location, plus VPN, DNS leak and CGNAT checks.',
+      tr: 'Genel IPv4 ve IPv6 adresiniz, servis sağlayıcınız ve konumunuz; VPN, DNS sızıntısı ve CGNAT kontrolü.',
+    },
+    facts: { en: ['No ads', 'No account'], tr: ['Reklamsız', 'Hesap gerekmez'] },
+  },
+  'ai.wiseapps.simtoolkit': {
+    icon: '/apps/ai.wiseapps.simtoolkit.png',
+    paid: false,
+    name: { en: 'SIM Toolkit: Network & Signal', tr: 'SIM Toolkit: Network & Signal' },
+    summary: {
+      en: 'SIM and signal details in plain language: 5G and LTE bands, dual SIM, USSD, and what to fix.',
+      tr: 'SIM ve sinyal bilgisini anlaşılır dille verir: 5G/LTE bantları, çift SIM, USSD ve çözüm adımları.',
+    },
+    facts: { en: [], tr: [] },
+  },
+  'com.revolvesoft.device_info': {
+    icon: '/apps/com.revolvesoft.device_info.jpg',
+    paid: false,
+    name: { en: 'Device Info: CPU & System Info', tr: 'Cihaz Bilgisi: CPU & Sistem' },
+    summary: {
+      en: 'Phone hardware and system details: CPU, RAM, battery, sensors, network and storage, with hardware tests.',
+      tr: 'Telefonun donanım ve sistem bilgileri: CPU, RAM, pil, sensörler, ağ ve depolama; donanım testleriyle.',
+    },
+    facts: { en: [], tr: [] },
+  },
+  'ai.wiseapps.archiver': {
+    icon: '/apps/ai.wiseapps.archiver.png',
+    paid: false,
+    name: { en: 'Archiver: ZIP & RAR Extractor', tr: 'Archiver: ZIP & RAR Çıkarıcı' },
+    summary: {
+      en: 'Open, extract and create ZIP, RAR, 7Z and other archives, and browse them like folders.',
+      tr: 'ZIP, RAR, 7Z ve diğer arşivleri açar, çıkarır ve oluşturur; arşivlerde klasör gibi gezinirsiniz.',
+    },
+    facts: { en: ['No ads'], tr: ['Reklamsız'] },
+  },
+  'com.rs.qr_scanner': {
+    icon: '/apps/com.rs.qr_scanner.png',
+    paid: false,
+    name: { en: 'QR Code & Barcode Scanner', tr: 'QR Kod & Barkod Okuyucu' },
+    summary: {
+      en: 'Scan and create QR codes and barcodes, check links before opening them, and export history to CSV.',
+      tr: 'QR kod ve barkod okur ve oluşturur; bağlantıları açmadan önce gösterir, geçmişi CSV olarak dışa aktarır.',
+    },
+    facts: { en: [], tr: [] },
+  },
+  'com.rs.qr_scanner.pro': {
+    icon: '/apps/com.rs.qr_scanner.pro.png',
+    paid: true,
+    name: { en: 'QR & Barcode Scanner: No Ads', tr: 'Reklamsız QR Kod Tarayıcı' },
+    summary: {
+      en: 'The same scanner as a one-time purchase, with no ad SDK and no internet permission.',
+      tr: 'Aynı tarayıcının tek seferlik ücretli sürümü; reklam SDK’sı ve internet izni yok.',
+    },
+    facts: { en: ['No ads'], tr: ['Reklamsız'] },
+  },
+  'com.revolvesoft.ai_repair_diy': {
+    icon: '/apps/com.revolvesoft.ai_repair_diy.png',
+    paid: false,
+    name: { en: 'AI Repair DIY: Photo Fix Guide', tr: 'AI Tamir DIY: Fotoğrafla Onar' },
+    summary: {
+      en: 'Photograph something broken and get the likely fault, the tools, a cost estimate and safe repair steps.',
+      tr: 'Bozulan şeyin fotoğrafını çekin; olası arızayı, gereken aletleri, tahmini maliyeti ve güvenli onarım adımlarını görün.',
+    },
+    facts: { en: ['First guide free'], tr: ['İlk rehber ücretsiz'] },
+  },
+}
+
+export const appCount = Object.keys(apps).length

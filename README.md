@@ -1,11 +1,10 @@
 # WiseApps AI Marketing Site
 
-Single-page marketing site built with React + Vite for the WiseApps AI studio. It highlights GPT Refine for Slack, Revolve Soft’s Google Play and App Store portfolios, and the team.
+Corporate single-page site for WiseApps AI. It lists the company's Android apps published on Google Play (as Revolve Soft), each linking to its store page.
 
 ## Stack
-- React 18 with Vite
+- React 19 with Vite 7 (needs Node 20.19+ or 22.12+)
 - TailwindCSS for styling
-- Framer Motion for animations
 - React Router (single route with hash-based section navigation)
 - i18n via a simple translation map (English and Turkish)
 
@@ -23,14 +22,11 @@ npm run build
 Assets output to `dist/`. Use any static host (e.g., Vercel, Netlify, S3) to serve the built site.
 
 ## Content Management
-- Project cards and links live in `src/i18n/translations.js` under `projects.items`.
-- Team member names, roles, and photos are also in `src/i18n/translations.js`.
-- SEO meta tags and structured data are defined in `index.html`.
+- Apps: `src/data/apps.js` (order, names, summaries, facts) and icons in `public/apps/`. When an app is added or removed, also update the JSON-LD list in `index.html` and the app count and download figure in `src/i18n/translations.js`.
+- Company text, team and contact: `src/i18n/translations.js` (English and Turkish).
+- SEO meta tags and structured data: `index.html`.
 
 ## Sections
-- Hero, About, Projects, Team, CTA, Footer.
-- Header links use hash anchors (`/#about`, `/#work`, etc.) for smooth scrolling.
-
-## Notes
-- Dark mode is supported via theme toggle in context.
-- Images use remote Unsplash placeholders; replace with branded assets before launch.
+- Hero, Apps, Company (with Team), Contact, Footer.
+- Header links use hash anchors (`/#work`, `/#about`, `/#contact`).
+- Dark mode follows the system until the visitor picks one; language follows the browser until the visitor picks one.

@@ -1,18 +1,32 @@
 import { useAppContext } from '../context/AppContext.jsx'
 
+const options = [
+  { code: 'en', label: 'EN', name: 'English' },
+  { code: 'tr', label: 'TR', name: 'Türkçe' },
+]
+
 const LanguageToggle = () => {
-  const { language, toggleLanguage } = useAppContext()
+  const { language, setLanguage, t } = useAppContext()
 
   return (
-    <button
-      type="button"
-      onClick={toggleLanguage}
-      className="flex items-center rounded-full border border-slate-200/80 bg-white/70 text-xs font-semibold text-slate-700 shadow-sm transition hover:border-slate-300 hover:bg-white dark:border-white/20 dark:bg-white/10 dark:text-white"
-      aria-label="Toggle language"
-    >
-      <span className={`px-3 py-1 ${language === 'en' ? 'text-brand-pink' : 'text-slate-400 dark:text-slate-500'}`}>EN</span>
-      <span className={`px-3 py-1 ${language === 'tr' ? 'text-brand-pink' : 'text-slate-400 dark:text-slate-500'}`}>TR</span>
-    </button>
+    <div role="group" aria-label={t('language')} className="flex items-center text-[13px] font-semibold">
+      {options.map((option) => {
+        const active = language === option.code
+        return (
+          <button
+            key={option.code}
+            type="button"
+            lang={option.code}
+            onClick={() => setLanguage(option.code)}
+            aria-pressed={active}
+            aria-label={option.name}
+            className={`h-11 min-w-[40px] px-2 ${active ? 'text-ink underline decoration-2 underline-offset-[6px]' : 'text-muted hover:text-ink'}`}
+          >
+            {option.label}
+          </button>
+        )
+      })}
+    </div>
   )
 }
 

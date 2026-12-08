@@ -22,3 +22,6 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# unslop-anything working files
+.unslop-anything/wiring.json

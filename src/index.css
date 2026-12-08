@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400&family=IBM+Plex+Sans:wght@400;600&display=swap');
 
 @tailwind base;
 @tailwind components;
@@ -6,30 +6,80 @@
 
 @layer base {
   :root {
-    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
-    color: #0f172a;
-    background-color: #f7f9fc;
-    text-rendering: optimizeLegibility;
-    -webkit-font-smoothing: antialiased;
+    --page: 255 255 255;
+    --surface: 244 246 248;
+    --ink: 14 26 38;
+    --muted: 74 86 99;
+    --line: 220 225 230;
+    --accent: 10 86 132;
+    --on-accent: 255 255 255;
+    color-scheme: light;
+  }
+
+  .dark {
+    --page: 11 18 25;
+    --surface: 17 27 37;
+    --ink: 232 237 242;
+    --muted: 160 173 186;
+    --line: 38 52 66;
+    --accent: 110 205 245;
+    --on-accent: 8 20 30;
+    color-scheme: dark;
+  }
+
+  html {
+    scroll-padding-top: 5rem;
+    -webkit-text-size-adjust: 100%;
   }
 
   body {
-    @apply bg-[#f7f9fc] text-slate-900 dark:bg-brand-dark dark:text-slate-100;
+    @apply bg-page font-sans text-ink antialiased;
     margin: 0;
     min-height: 100vh;
+    text-rendering: optimizeLegibility;
+  }
+
+  ::selection {
+    background: rgb(var(--accent) / 0.25);
+  }
+
+  :focus-visible {
+    outline: 2px solid rgb(var(--accent));
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
   }
 }
 
 @layer components {
-  .btn-gradient {
-    @apply inline-flex items-center justify-center rounded-full bg-brand-gradient px-6 py-3 text-sm font-semibold text-white shadow-lg shadow-brand-pink/30 transition hover:-translate-y-0.5 hover:shadow-xl hover:shadow-brand-pink/40 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-pink;
+  .wrap {
+    @apply mx-auto w-full max-w-page px-5 sm:px-8;
   }
 
-  .card-surface {
-    @apply rounded-3xl border border-white/60 bg-white/80 p-8 shadow-soft backdrop-blur dark:border-white/10 dark:bg-white/5;
+  .btn {
+    @apply inline-flex min-h-[44px] items-center justify-center rounded-md px-5 text-[15px] font-semibold;
+    transition-property: background-color, border-color, color;
+    transition-duration: 150ms;
   }
 
-  .section-title {
-    @apply text-3xl font-semibold tracking-tight text-slate-900 dark:text-white;
+  .btn-primary {
+    @apply btn bg-accent text-on-accent hover:bg-accent/90;
+  }
+
+  .btn-secondary {
+    @apply btn border border-line text-ink hover:border-ink/40;
+  }
+
+  .link {
+    @apply text-accent underline decoration-accent/30 underline-offset-4 hover:decoration-accent;
+  }
+
+  .h2 {
+    @apply text-2xl font-semibold tracking-tight sm:text-3xl;
   }
 }
