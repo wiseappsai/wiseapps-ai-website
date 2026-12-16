@@ -31,3 +31,7 @@ Assets output to `dist/`. Use any static host (e.g., Vercel, Netlify, S3) to ser
 - Hero, Apps, Company (with Team), Contact, Footer.
 - Header links use hash anchors (`/#work`, `/#about`, `/#contact`).
 - Dark mode follows the system until the visitor picks one; language follows the browser until the visitor picks one.
+
+## Reminders
+- Privacy policy pages in `public/privacy/` still list `revolvesoftware@gmail.com` as the contact address, while the site uses `info@wiseapps.ai`. The owner decided on 16 Dec 2026 to keep it for now; revisit later.
+- After this site is live, update each app's privacy policy URL in Play Console to its `https://wiseapps.ai/privacy/<slug>/` page.
