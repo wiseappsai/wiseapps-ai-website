@@ -23,11 +23,25 @@ const ScrollToHash = () => {
   return null
 }
 
+// Policy pages are static files in public/privacy and public/terms, served as <path>/index.html.
+// A link typed without the trailing slash falls back to this app, so send it to the static page.
+const StaticPageRedirect = () => {
+  useEffect(() => {
+    const { pathname, search, hash } = window.location
+    if (/^\/(privacy|terms)(\/[^/]+)*$/.test(pathname)) {
+      window.location.replace(`${pathname}/${search}${hash}`)
+    }
+  }, [])
+
+  return null
+}
+
 const App = () => (
   <>
     <ScrollToHash />
     <Routes>
       <Route path="/" element={<HomePage />} />
+      <Route path="*" element={<StaticPageRedirect />} />
     </Routes>
   </>
 )
