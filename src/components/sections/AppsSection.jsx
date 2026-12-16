@@ -22,14 +22,25 @@ const AppRow = ({ pkg }) => {
         <p className="mt-1 text-[15px] leading-relaxed text-muted">{app.summary[language]}</p>
         <div className="mt-1 flex flex-wrap items-center gap-x-4 text-[14px]">
           <span className="text-muted">{facts.join(', ')}</span>
+          {app.upcoming ? (
+            <span className="inline-flex min-h-[44px] items-center font-semibold text-muted">{t('apps.soon')}</span>
+          ) : (
+            <a
+              href={url}
+              target="_blank"
+              rel="noreferrer"
+              className="-mx-1 inline-flex min-h-[44px] items-center px-1 font-semibold text-accent underline decoration-accent/30 underline-offset-4 hover:decoration-accent"
+              aria-label={`${t('apps.open')}: ${app.name[language]}`}
+            >
+              {t('apps.open')}
+            </a>
+          )}
           <a
-            href={url}
-            target="_blank"
-            rel="noreferrer"
-            className="-mx-1 inline-flex min-h-[44px] items-center px-1 font-semibold text-accent underline decoration-accent/30 underline-offset-4 hover:decoration-accent"
-            aria-label={`${t('apps.open')}: ${app.name[language]}`}
+            href={app.privacy}
+            className="-mx-1 inline-flex min-h-[44px] items-center px-1 text-accent underline decoration-accent/30 underline-offset-4 hover:decoration-accent"
+            aria-label={`${t('apps.privacy')}: ${app.name[language]}`}
           >
-            {t('apps.open')}
+            {t('apps.privacy')}
           </a>
         </div>
       </div>

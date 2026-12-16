@@ -23,6 +23,7 @@ Assets output to `dist/`. Use any static host (e.g., Vercel, Netlify, S3) to ser
 
 ## Content Management
 - Apps: `src/data/apps.js` (order, names, summaries, facts) and icons in `public/apps/`. When an app is added or removed, also update the JSON-LD list in `index.html` and the app count and download figure in `src/i18n/translations.js`.
+- Privacy policies: static pages in `public/privacy/<slug>/index.html` (one per app, plus `public/privacy/index.html` listing them all) and AI Repair DIY's terms in `public/terms/ai-repair-diy/`. Each app's `privacy` field in `src/data/apps.js` points to its page. Add a page and a link to the list when an app is added. An app with `upcoming: true` shows "Coming soon" instead of a store link.
 - Company text, team and contact: `src/i18n/translations.js` (English and Turkish).
 - SEO meta tags and structured data: `index.html`.
 

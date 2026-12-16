@@ -1,5 +1,5 @@
 import { useAppContext } from '../context/AppContext.jsx'
-import { PLAY_DEVELOPER_URL } from '../data/apps.js'
+import { PLAY_DEVELOPER_URL, PRIVACY_INDEX_URL } from '../data/apps.js'
 import Logo from './Logo.jsx'
 
 const Footer = () => {
@@ -16,6 +16,9 @@ const Footer = () => {
             Google Play
           </a>
           </span>
+          <a href={PRIVACY_INDEX_URL} className="link">
+            {t('footer.privacy')}
+          </a>
         </p>
       </div>
     </footer>

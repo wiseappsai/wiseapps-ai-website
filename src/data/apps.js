@@ -3,6 +3,10 @@
 // Listed: apps live on Google Play that the owner chose to show (Hadisi Şerif is left out on purpose).
 // Names follow each store listing in that language. Icons are the store icons, saved in public/apps.
 
+// Each app's privacy policy is a static page in public/privacy/<slug>/ (moved from GitHub repos and gists, Dec 2026).
+
+export const PRIVACY_INDEX_URL = '/privacy/'
+
 export const PLAY_DEVELOPER_URL = 'https://play.google.com/store/apps/developer?id=revolve+soft'
 
 export const playUrl = (pkg) => `https://play.google.com/store/apps/details?id=${pkg}`
@@ -19,11 +23,13 @@ export const order = [
   'ai.wiseapps.whatismyip',
   'com.revolvesoft.ai_repair_diy',
   'com.revolvesoft.blockpuzzle',
+  'com.revolvesoft.multitimer',
 ]
 
 export const apps = {
   'com.rs.data_usage': {
     icon: '/apps/com.rs.data_usage.png',
+    privacy: '/privacy/data-usage/',
     paid: false,
     name: { en: 'Data Usage Tracker Monitor', tr: 'Veri Takibi ve Monitör Mobil' },
     summary: {
@@ -34,6 +40,7 @@ export const apps = {
   },
   'ai.wiseapps.whatismyip': {
     icon: '/apps/ai.wiseapps.whatismyip.png',
+    privacy: '/privacy/what-is-my-ip/',
     paid: false,
     name: { en: 'What Is My IP? VPN & DNS Check', tr: 'What Is My IP? VPN & DNS Check' },
     summary: {
@@ -44,6 +51,7 @@ export const apps = {
   },
   'ai.wiseapps.simtoolkit': {
     icon: '/apps/ai.wiseapps.simtoolkit.png',
+    privacy: '/privacy/sim-toolkit/',
     paid: false,
     name: { en: 'SIM Toolkit: Network & Signal', tr: 'SIM Toolkit: Network & Signal' },
     summary: {
@@ -54,6 +62,7 @@ export const apps = {
   },
   'com.revolvesoft.device_info': {
     icon: '/apps/com.revolvesoft.device_info.jpg',
+    privacy: '/privacy/device-info/',
     paid: false,
     name: { en: 'Device Info: CPU & System Info', tr: 'Cihaz Bilgisi: CPU & Sistem' },
     summary: {
@@ -64,6 +73,7 @@ export const apps = {
   },
   'ai.wiseapps.archiver': {
     icon: '/apps/ai.wiseapps.archiver.png',
+    privacy: '/privacy/archiver/',
     paid: false,
     name: { en: 'Archiver: ZIP & RAR Extractor', tr: 'Archiver: ZIP & RAR Çıkarıcı' },
     summary: {
@@ -74,6 +84,7 @@ export const apps = {
   },
   'com.rs.qr_scanner': {
     icon: '/apps/com.rs.qr_scanner.png',
+    privacy: '/privacy/qr-scanner/',
     paid: false,
     name: { en: 'QR Code & Barcode Scanner', tr: 'QR Kod & Barkod Okuyucu' },
     summary: {
@@ -84,6 +95,7 @@ export const apps = {
   },
   'com.rs.qr_scanner.pro': {
     icon: '/apps/com.rs.qr_scanner.pro.png',
+    privacy: '/privacy/qr-scanner-pro/',
     paid: true,
     name: { en: 'QR & Barcode Scanner: No Ads', tr: 'Reklamsız QR Kod Tarayıcı' },
     summary: {
@@ -94,6 +106,7 @@ export const apps = {
   },
   'com.revolvesoft.ai_repair_diy': {
     icon: '/apps/com.revolvesoft.ai_repair_diy.png',
+    privacy: '/privacy/ai-repair-diy/',
     paid: false,
     name: { en: 'AI Repair DIY: Photo Fix Guide', tr: 'AI Tamir DIY: Fotoğrafla Onar' },
     summary: {
@@ -104,6 +117,7 @@ export const apps = {
   },
   'ai.wiseapps.batterylens': {
     icon: '/apps/ai.wiseapps.batterylens.png',
+    privacy: '/privacy/battery-lens/',
     paid: false,
     name: { en: 'Battery Lens: Charge Monitor', tr: 'Battery Lens: Charge Monitor' },
     summary: {
@@ -114,6 +128,7 @@ export const apps = {
   },
   'com.revolvesoft.blockpuzzle': {
     icon: '/apps/com.revolvesoft.blockpuzzle.png',
+    privacy: '/privacy/block-puzzle/',
     paid: false,
     name: { en: 'Block Puzzle: Iznik Tiles', tr: 'Blok Bulmaca: Çini' },
     summary: {
@@ -121,6 +136,19 @@ export const apps = {
       tr: '8×8 tahtada, İznik çinisi desenli sakin bir blok bulmaca. Süre sınırı yok.',
     },
     facts: { en: ['Works offline'], tr: ['İnternetsiz çalışır'] },
+  },
+  'com.revolvesoft.multitimer': {
+    icon: '/apps/com.revolvesoft.multitimer.png',
+    privacy: '/privacy/multitimer-live/',
+    paid: false,
+    // Not public on Google Play yet (store page returns 404 on 16 Dec 2026). Remove this flag once it is live.
+    upcoming: true,
+    name: { en: 'MultiTimer Live: Multi Timer', tr: 'MultiTimer Live: Çoklu Sayaç' },
+    summary: {
+      en: 'Run several timers at once and see the time left on your lock screen and status bar.',
+      tr: 'Birden çok zamanlayıcıyı aynı anda çalıştırın; kalan süreyi kilit ekranında ve durum çubuğunda görün.',
+    },
+    facts: { en: ['No account'], tr: ['Hesap gerekmez'] },
   },
 }
 

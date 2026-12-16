@@ -17,8 +17,10 @@ export const translations = {
     },
     apps: {
       title: 'Apps on Google Play',
-      body: 'Every app below is live on Google Play. Each link opens its store page.',
+      body: 'The apps below are on Google Play. Each one links to its store page and its privacy policy.',
       open: 'Open on Google Play',
+      soon: 'Coming soon to Google Play',
+      privacy: 'Privacy policy',
       free: 'Free',
       paid: 'Paid',
     },
@@ -41,6 +43,7 @@ export const translations = {
     },
     footer: {
       line: 'Apps published on Google Play as Revolve Soft.',
+      privacy: 'Privacy policies',
     },
   },
   tr: {
@@ -61,8 +64,10 @@ export const translations = {
     },
     apps: {
       title: 'Google Play’deki uygulamalar',
-      body: 'Aşağıdaki uygulamaların hepsi Google Play’de yayında. Her bağlantı uygulamanın mağaza sayfasını açar.',
+      body: 'Aşağıdaki uygulamalar Google Play’de. Her birinin mağaza sayfasına ve gizlilik politikasına bağlantı var.',
       open: 'Google Play’de aç',
+      soon: 'Yakında Google Play’de',
+      privacy: 'Gizlilik politikası',
       free: 'Ücretsiz',
       paid: 'Ücretli',
     },
@@ -85,6 +90,7 @@ export const translations = {
     },
     footer: {
       line: 'Uygulamalar Google Play’de Revolve Soft adıyla yayınlanır.',
+      privacy: 'Gizlilik politikaları',
     },
   },
 }
