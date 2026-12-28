@@ -187,7 +187,7 @@ export const apps = {
     paid: false,
     // Not public on Google Play yet (28 Dec 2026). Once the store page is live, remove this flag and add the app to index.html.
     upcoming: true,
-    name: { en: 'RingSay: Caller Name Announcer', tr: 'RingSay: Arayanı Söyleyen Uygulama' },
+    name: { en: 'RingSay: Caller Name Announcer', tr: 'RingSay arayanın ismini söyler' },
     summary: {
       en: 'Says the name of the person calling out loud while the phone rings, in your language and without internet access.',
       tr: 'Telefon çalarken arayanın adını kendi dilinizde sesli söyler; internet erişimi yoktur.',
