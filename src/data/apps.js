@@ -174,7 +174,7 @@ export const apps = {
     paid: false,
     // Not public on Google Play yet (28 Dec 2026). Once the store page is live, remove this flag and add the app to index.html.
     upcoming: true,
-    name: { en: 'LandLap: Land Area Measure', tr: 'LandLap: Arazi Alan Ölçümü' },
+    name: { en: 'LandLap: GPS Land Area Measure', tr: 'LandLap: Arazi ve Tarla Ölçme' },
     summary: {
       en: 'Measure land by walking its edge with GPS or tapping its corners on a satellite map, in hectares, acres or local units.',
       tr: 'Araziyi GPS ile çevresinde yürüyerek veya uydu haritasında köşelerine dokunarak ölçün; hektar, dönüm ve yerel birimlerle.',
