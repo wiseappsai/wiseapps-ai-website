@@ -213,7 +213,7 @@ export const apps = {
     paid: false,
     // Not public on Google Play yet (28 Dec 2026). Once the store page is live, remove this flag and add the app to index.html.
     upcoming: true,
-    name: { en: 'KML & KMZ Viewer: LayerPin', tr: 'KML ve KMZ Açıcı: LayerPin' },
+    name: { en: 'KML, KMZ, GPX Viewer: LayerPin', tr: 'KML KMZ Dosya Açma: LayerPin' },
     summary: {
       en: 'Opens KML, KMZ, GPX and GeoJSON files on street and satellite maps, with measuring, pins and export.',
       tr: 'KML, KMZ, GPX ve GeoJSON dosyalarını sokak ve uydu haritasında açar; ölçüm, işaret ekleme ve dışa aktarma sunar.',
