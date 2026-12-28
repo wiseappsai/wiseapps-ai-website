@@ -26,6 +26,7 @@ export const order = [
   'com.revolvesoft.multitimer',
   'ai.wiseapps.heatcheck',
   'ai.wiseapps.landlap',
+  'ai.wiseapps.ringsay',
 ]
 
 export const apps = {
@@ -175,6 +176,19 @@ export const apps = {
     summary: {
       en: 'Measure land by walking its edge with GPS or tapping its corners on a satellite map, in hectares, acres or local units.',
       tr: 'Araziyi GPS ile çevresinde yürüyerek veya uydu haritasında köşelerine dokunarak ölçün; hektar, dönüm ve yerel birimlerle.',
+    },
+    facts: { en: ['No ads', 'No account'], tr: ['Reklamsız', 'Hesap gerekmez'] },
+  },
+  'ai.wiseapps.ringsay': {
+    icon: '/apps/ai.wiseapps.ringsay.png',
+    privacy: '/privacy/ringsay/',
+    paid: false,
+    // Not public on Google Play yet (28 Dec 2026). Once the store page is live, remove this flag and add the app to index.html.
+    upcoming: true,
+    name: { en: 'RingSay: Caller Name Announcer', tr: 'RingSay: Arayanı Söyleyen Uygulama' },
+    summary: {
+      en: 'Says the name of the person calling out loud while the phone rings, in your language and without internet access.',
+      tr: 'Telefon çalarken arayanın adını kendi dilinizde sesli söyler; internet erişimi yoktur.',
     },
     facts: { en: ['No ads', 'No account'], tr: ['Reklamsız', 'Hesap gerekmez'] },
   },
