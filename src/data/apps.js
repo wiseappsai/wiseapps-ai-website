@@ -27,6 +27,7 @@ export const order = [
   'ai.wiseapps.heatcheck',
   'ai.wiseapps.landlap',
   'ai.wiseapps.ringsay',
+  'ai.wiseapps.duskdial',
 ]
 
 export const apps = {
@@ -189,6 +190,19 @@ export const apps = {
     summary: {
       en: 'Says the name of the person calling out loud while the phone rings, in your language and without internet access.',
       tr: 'Telefon çalarken arayanın adını kendi dilinizde sesli söyler; internet erişimi yoktur.',
+    },
+    facts: { en: ['No ads', 'No account'], tr: ['Reklamsız', 'Hesap gerekmez'] },
+  },
+  'ai.wiseapps.duskdial': {
+    icon: '/apps/ai.wiseapps.duskdial.png',
+    privacy: '/privacy/duskdial/',
+    paid: false,
+    // Not public on Google Play yet (28 Dec 2026). Once the store page is live, remove this flag and add the app to index.html.
+    upcoming: true,
+    name: { en: 'DuskDial: Bedside Night Clock', tr: 'DuskDial: Gece Başucu Saati' },
+    summary: {
+      en: 'Turns a charging phone into a bedside clock, with a red night look, a calendar and music buttons.',
+      tr: 'Şarjdaki telefonu başucu saatine çevirir: kırmızı gece görünümü, takvim ve müzik düğmeleri.',
     },
     facts: { en: ['No ads', 'No account'], tr: ['Reklamsız', 'Hesap gerekmez'] },
   },
