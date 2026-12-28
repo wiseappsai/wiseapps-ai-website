@@ -200,7 +200,7 @@ export const apps = {
     paid: false,
     // Not public on Google Play yet (28 Dec 2026). Once the store page is live, remove this flag and add the app to index.html.
     upcoming: true,
-    name: { en: 'DuskDial: Bedside Night Clock', tr: 'DuskDial: Gece Başucu Saati' },
+    name: { en: 'DuskDial: Bedside Night Clock', tr: 'DuskDial: Gece ve Masa Saati' },
     summary: {
       en: 'Turns a charging phone into a bedside clock, with a red night look, a calendar and music buttons.',
       tr: 'Şarjdaki telefonu başucu saatine çevirir: kırmızı gece görünümü, takvim ve müzik düğmeleri.',
