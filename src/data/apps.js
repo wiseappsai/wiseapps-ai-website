@@ -24,6 +24,7 @@ export const order = [
   'com.revolvesoft.ai_repair_diy',
   'com.revolvesoft.blockpuzzle',
   'com.revolvesoft.multitimer',
+  'ai.wiseapps.heatcheck',
 ]
 
 export const apps = {
@@ -149,6 +150,19 @@ export const apps = {
       tr: 'Birden çok zamanlayıcıyı aynı anda çalıştırın; kalan süreyi kilit ekranında ve durum çubuğunda görün.',
     },
     facts: { en: ['No account'], tr: ['Hesap gerekmez'] },
+  },
+  'ai.wiseapps.heatcheck': {
+    icon: '/apps/ai.wiseapps.heatcheck.png',
+    privacy: '/privacy/heatcheck/',
+    paid: false,
+    // Not public on Google Play yet (28 Dec 2026). Once the store page is live, remove this flag and add the app to index.html.
+    upcoming: true,
+    name: { en: 'HeatCheck: Phone Temperature', tr: 'HeatCheck: Telefon Sıcaklığı' },
+    summary: {
+      en: 'Live battery temperature with overheating alerts, history, a widget and the reading in your status bar.',
+      tr: 'Canlı pil sıcaklığı, aşırı ısınma uyarıları, geçmiş, widget ve durum çubuğunda sıcaklık.',
+    },
+    facts: { en: ['No ads', 'No account'], tr: ['Reklamsız', 'Hesap gerekmez'] },
   },
 }
 
